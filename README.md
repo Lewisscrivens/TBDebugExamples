@@ -34,7 +34,7 @@ It has a couple of levels to try the debugger in, and an enemy with its own wind
 
 ## 👀 Preview
 
-<!-- TODO: Add a screenshot of the debugger open in L_Playground here. -->
+<img width="2944" height="1432" alt="image" src="https://github.com/user-attachments/assets/362fc0d0-3682-4a01-b5cf-4212744ee8b4" />
 
 <p>&nbsp;</p>
 
