@@ -62,8 +62,8 @@ void UTBDebugExamplesWindow_Enemies::DrawWindowContents()
 		ImGui::TableSetupScrollFreeze(0, 1);
 		ImGui::TableSetupColumn("Name");
 		ImGui::TableSetupColumn("Health");
-		ImGui::TableSetupColumn("Distance", ImGuiTableColumnFlags_WidthFixed);
-		ImGui::TableSetupColumn("", ImGuiTableColumnFlags_WidthFixed);
+		ImGui::TableSetupColumn("Distance", ImGuiTableColumnFlags_WidthFixed | ImGuiTableColumnFlags_NoResize);
+		ImGui::TableSetupColumn("", ImGuiTableColumnFlags_WidthFixed | ImGuiTableColumnFlags_NoResize);
 		ImGui::TableHeadersRow();
 		
 		for (ATBDebugExamplesEnemy* const Enemy : Enemies)
