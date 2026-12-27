@@ -34,7 +34,7 @@ It has a couple of levels to try the debugger in, and an enemy with its own wind
 
 ## 👀 Preview
 
-<img width="2944" height="1432" alt="image" src="https://github.com/user-attachments/assets/362fc0d0-3682-4a01-b5cf-4212744ee8b4" />
+<img width="2962" height="1451" alt="image" src="https://github.com/user-attachments/assets/27f749e2-d6bd-4a5e-9237-88237a9eb33c" />
 
 <p>&nbsp;</p>
 
