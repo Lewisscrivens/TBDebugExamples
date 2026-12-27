@@ -13,7 +13,8 @@ public class TBDebugExamples : ModuleRules
 			"Core",
 			"Slate",
 			"SlateCore",
-			"Engine"
+			"Engine",
+			"TBDebugDraw"
 		});
 
 		PrivateDependencyModuleNames.AddRange(new string[]

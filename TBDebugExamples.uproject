@@ -1,6 +1,6 @@
 {
 	"FileVersion": 3,
-	"EngineAssociation": "5.8",
+	"EngineAssociation": "5.9",
 	"Category": "Toolbox",
 	"Description": "Example for TBDebug plugin usage.",
 	"Modules": [
@@ -8,6 +8,14 @@
 			"Name": "TBDebugExamples",
 			"Type": "Runtime",
 			"LoadingPhase": "Default"
+		},
+		{
+			"Name": "TBDebugExamplesDebug",
+			"Type": "DeveloperTool",
+			"LoadingPhase": "Default",
+			"TargetConfigurationDenyList": [
+				"Shipping"
+			]
 		},
 		{
 			"Name": "TBDebugExamplesEditor",
