@@ -32,6 +32,13 @@
 			]
 		},
 		{
+			"Name": "AllToolsets",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
 			"Name": "TBImGui",
 			"Enabled": true
 		},
